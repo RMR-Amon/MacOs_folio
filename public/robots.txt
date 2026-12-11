@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://r-m-r-macos-folio.netlify.app/sitemap.xml
